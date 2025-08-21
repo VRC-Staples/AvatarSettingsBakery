@@ -1,0 +1,24 @@
+{
+    "name": "cam.presetganerator",
+    "rootNamespace": "",
+    "references": [
+        "VRC.SDK3A",
+        "VRC.SDKBase",
+        "lyuma.av3emulator"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "lyuma.av3emulator",
+            "expression": "",
+            "define": "CAM_PGDEFINE_AV3EMULATOR"
+        }
+    ],
+    "noEngineReferences": false
+}
